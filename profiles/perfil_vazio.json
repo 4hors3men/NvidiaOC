@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "gpu_uuid": "",
+  "fan_curve": {
+    "low_c": 40,
+    "high_c": 80,
+    "emergency_c": 85
+  },
+  "values": {
+    "core_offset_mhz": null,
+    "core_lock_mhz": null,
+    "memory_offset_mhz": null,
+    "memory_lock_mhz": null,
+    "power_limit_w": null,
+    "fan_init_pct": null,
+    "fan_min_pct": null,
+    "fan_max_pct": null
+  },
+  "remember_values": false,
+  "fan_mode": "simple",
+  "fan_points": [
+    {
+      "temperature_c": 30,
+      "fan_pct": 30
+    },
+    {
+      "temperature_c": 45,
+      "fan_pct": 40
+    },
+    {
+      "temperature_c": 60,
+      "fan_pct": 55
+    },
+    {
+      "temperature_c": 70,
+      "fan_pct": 75
+    },
+    {
+      "temperature_c": 80,
+      "fan_pct": 100
+    }
+  ]
+}

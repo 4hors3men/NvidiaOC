@@ -1,0 +1,61 @@
+# NvidiaOC — arquivos gerados na compilação (não vão para o GitHub)
+
+# Saídas do compilador
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.o
+*.res
+*.pch
+*.ipdb
+*.iobj
+
+# Pastas de build (CMake, MSVC e scripts do projeto)
+build/
+dist/
+release/
+out/
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+
+# Arquivos gerados pelo CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Perfis salvos pelo usuário (só o modelo vazio vai para o repositório)
+profiles/*.json
+!profiles/perfil_vazio.json
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Arquivos do Windows/macOS e pacotes
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.zip
+*.7z
